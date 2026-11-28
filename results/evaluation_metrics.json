@@ -1,0 +1,11 @@
+{
+    "accuracy": 0.9367,
+    "precision": 0.8186,
+    "recall": 1.0,
+    "f1_score": 0.9002,
+    "training_samples": 4500,
+    "testing_samples": 2100,
+    "actual_anomalies": 600,
+    "detected_anomalies": 733,
+    "fit_and_prediction_time_seconds": 0.4959
+}
