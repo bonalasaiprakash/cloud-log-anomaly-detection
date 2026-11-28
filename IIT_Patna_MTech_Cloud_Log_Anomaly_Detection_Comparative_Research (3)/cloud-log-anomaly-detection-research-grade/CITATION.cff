@@ -1,0 +1,7 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite the project author and title."
+title: "Machine Learning-Based Cloud Log Anomaly Detection"
+type: software
+authors:
+  - family-names: "Prakash"
+    given-names: "Bonala Sai"

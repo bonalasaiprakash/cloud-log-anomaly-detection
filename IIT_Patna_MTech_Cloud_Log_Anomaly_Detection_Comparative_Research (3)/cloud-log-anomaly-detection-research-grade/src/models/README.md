@@ -1,0 +1,1 @@
+The current Isolation Forest training implementation is in `src/anomaly_detection.py`. This folder is reserved for future refactoring.\n
